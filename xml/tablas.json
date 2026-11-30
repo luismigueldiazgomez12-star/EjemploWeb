@@ -1,0 +1,96 @@
+{
+  "tabla": {
+    "nombre": [
+      {
+        "$": {
+          "id": "1"
+        },
+        "fecha": "41934"
+        ,
+        "producto": "Pdto001"
+        ,
+        "comprador": "Pepe"
+        ,
+        "unidades": "5"
+        ,
+        "importe": "5,50"
+        
+      },
+      {
+        "$": {
+          "id": "2"
+        },
+        "fecha": "41895"
+        ,
+        "producto": "Pdto002",
+
+        "comprador": "Ana"
+        ,
+        "unidades": "11"
+        ,
+        "importe": "12,10"
+    
+      },
+      {
+        "$": {
+          "id": "3"
+        },
+        "fecha": "41744",
+
+        "producto": "Pdto003",
+
+        "comprador": "Pepe",
+
+        "unidades": "1",
+
+        "importe":  "1,10"
+        
+      },
+      {
+        "$": {
+          "id": "4"
+        },
+        "fecha": "41931",
+
+        "producto": "Pdto001",
+
+        "comprador": "Ana",
+
+        "unidades": "3",
+
+        "importe": "3,30"
+        
+      },
+      {
+        "$": {
+          "id": "5"
+        },
+        "fecha": "41864",
+
+        "producto":"Pdto002",
+
+        "comprador": "Pepe",
+
+        "unidades": "11",
+
+        "importe": "12,10"
+
+      },
+      {
+        "$": {
+          "id": "6"
+        },
+        "fecha": "41994",
+
+        "producto": "Pdto003",
+
+        "comprador": "Ana",
+
+        "unidades": "5",
+        
+        "importe": "5,50"
+        
+      }
+    ]
+  }
+}
